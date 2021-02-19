@@ -1,5 +1,6 @@
 浙商银行 DB-Third-Round2021
 功能需求
+
 一、Native ORC 支持事务等
 原因：整体平台规划与数据集架构规划
 功能描述：Native ORC 表支持普通AO表具有的所有特性（如事务，DDL语法等）
